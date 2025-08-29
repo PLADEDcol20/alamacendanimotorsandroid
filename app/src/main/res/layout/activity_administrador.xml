@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/gris_claro">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/verde_oscuro"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:layout_marginBottom="20dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="👨‍💻 PANEL ADMINISTRADOR"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="@color/blanco"
+                android:gravity="center" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnVerVentas"
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:text="📈 VER TODAS LAS VENTAS"
+            android:textSize="16sp"
+            android:backgroundTint="@color/verde_principal"
+            android:textColor="@color/blanco"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/btnGestionarProductos"
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:text="🛠️ GESTIONAR PRODUCTOS"
+            android:textSize="16sp"
+            android:backgroundTint="@color/verde_claro"
+            android:textColor="@color/blanco"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/btnReportes"
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:text="📊 REPORTES"
+            android:textSize="16sp"
+            android:backgroundTint="@color/verde_oscuro"
+            android:textColor="@color/blanco"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/btnInventario"
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:text="📦 INVENTARIO"
+            android:textSize="16sp"
+            android:backgroundTint="@color/verde_principal"
+            android:textColor="@color/blanco"
+            android:layout_marginBottom="20dp" />
+
+        <Button
+            android:id="@+id/btnVolver"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="⬅️ VOLVER"
+            android:backgroundTint="@color/gris_oscuro"
+            android:textColor="@color/blanco" />
+
+    </LinearLayout>
+</ScrollView>
